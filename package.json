@@ -1,0 +1,1 @@
+{ "name": "mvp-work-log-app", "version": "1.0.0", "private": true, "workspaces": [ "backend", "frontend" ], "scripts": { "dev": "concurrently \"npm run dev -w backend\" \"npm run dev -w frontend\"", "lint": "npm run lint -ws", "test": "npm run test -ws" }, "devDependencies": { "concurrently": "^8.2.2" } }
